@@ -1,0 +1,441 @@
+@import "tailwindcss";
+@config "../../tailwind.config.js";
+
+/* Rink Fonts */
+@font-face {
+    font-family: 'Rink';
+    src: url('/fonts/Rink/WOFF2/Rink-Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Rink';
+    src: url('/fonts/Rink/WOFF2/Rink-Extralight.woff2') format('woff2');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Rink';
+    src: url('/fonts/Rink/WOFF2/Rink-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Rink';
+    src: url('/fonts/Rink/WOFF2/Rink-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Rink';
+    src: url('/fonts/Rink/WOFF2/Rink-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Rink';
+    src: url('/fonts/Rink/WOFF2/Rink-Semibold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Rink';
+    src: url('/fonts/Rink/WOFF2/Rink-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Rink';
+    src: url('/fonts/Rink/WOFF2/Rink-Extrabold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Rink';
+    src: url('/fonts/Rink/WOFF2/Rink-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+}
+
+/* Helvena Fonts */
+@font-face {
+    font-family: 'Helvena';
+    src: url('/fonts/Helvena/WOFF2/Helvena-Extralight.woff2') format('woff2');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvena';
+    src: url('/fonts/Helvena/WOFF2/Helvena-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvena';
+    src: url('/fonts/Helvena/WOFF2/Helvena-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvena';
+    src: url('/fonts/Helvena/WOFF2/Helvena-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvena';
+    src: url('/fonts/Helvena/WOFF2/Helvena-Semibold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvena';
+    src: url('/fonts/Helvena/WOFF2/Helvena-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvena';
+    src: url('/fonts/Helvena/WOFF2/Helvena-Extrabold.woff2') format('woff2');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvena';
+    src: url('/fonts/Helvena/WOFF2/Helvena-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+}
+
+:root {
+    --font-Rink: 'Rink', sans-serif;
+    --font-helvena: 'Helvena', sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+
+.Hover-effect:hover {
+    transform: all;
+    transition: all 0.2s ease-in-out;
+}
+
+.Normal-scale {
+    transition: all 0.3s ease-in-out;
+}
+
+.Normal-scale:hover {
+    transform: scale(1.03);
+}
+
+.Hide-scrollBar::-webkit-scrollbar {
+    display: none;
+}
+
+/* Large-heading */
+
+.Main-heading {
+    font-size: 34px;
+    line-height: 38.4px;
+}
+
+@media (min-width: 768px) {
+    .Main-heading {
+        font-size: 38px;
+        line-height: 42.4px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .Main-heading {
+        font-size: 44px;
+        line-height: 50.4px;
+    }
+}
+
+.Sub-heading {
+    font-size: 28px;
+    line-height: 32.4px;
+}
+
+@media (min-width: 768px) {
+    .Sub-heading {
+        font-size: 34px;
+        line-height: 38.4px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .Sub-heading {
+        font-size: 40px;
+        line-height: 45.4px;
+    }
+}
+
+.Medium-heading {
+    font-size: 20px;
+    line-height: 23.4px;
+}
+
+@media (min-width: 768px) {
+    .Medium-heading {
+        font-size: 24px;
+        line-height: 27.4px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .Medium-heading {
+        font-size: 28px;
+        line-height: 32.4px;
+    }
+}
+
+
+.MediumSub-heading {
+    font-size: 24px;
+    line-height: 27.4px;
+
+    @media (min-width: 768px) {
+        font-size: 28px;
+        line-height: 31.4px;
+    }
+}
+
+.Small-heading {
+    font-size: 20px;
+    line-height: 23.4px;
+
+    @media (min-width: 768px) {
+        font-size: 24px;
+        line-height: 27.4px;
+    }
+}
+
+.Little-text {
+    font-size: 10px;
+    line-height: 13.4px;
+
+    @media (min-width: 768px) {
+        font-size: 12px;
+        line-height: 15.4px;
+    }
+}
+
+.Small-text {
+    font-size: 12px;
+    line-height: 15.4px;
+
+    @media (min-width: 768px) {
+        font-size: 14px;
+        line-height: 17.4px;
+    }
+}
+
+.Medium-text {
+    font-size: 14px;
+    line-height: 17.4px;
+
+    @media (min-width: 768px) {
+        font-size: 16px;
+        line-height: 19.4px;
+    }
+}
+
+.Normal-text {
+    font-size: 16px;
+    line-height: 19.4px;
+
+    @media (min-width: 768px) {
+        font-size: 18px;
+        line-height: 21.4px;
+    }
+}
+
+.Large-text {
+    font-size: 18px;
+    line-height: 21.4px;
+
+    @media (min-width: 768px) {
+        font-size: 20px;
+        line-height: 23.4px;
+    }
+}
+
+
+
+.BD-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #F1F6F8;
+    letter-spacing: 1px;
+    background-color: #1739E5;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+    text-align: center;
+    cursor: pointer;
+}
+
+.BD-button:hover {
+    transform: scale(1.03);
+    background-color: #10103E;
+}
+
+.LD-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #10103E;
+    letter-spacing: 1px;
+    background-color: #79CAF2;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+    text-align: center;
+    cursor: pointer;
+}
+
+.LD-button:hover {
+    transform: scale(1.03);
+    color: #F1F6F8;
+    background-color: #10103E;
+}
+
+.Border-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid #ADBAC0;
+    color: #10103E;
+    letter-spacing: 1px;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+    text-align: center;
+    cursor: pointer;
+}
+
+.Border-button:hover {
+    transform: scale(1.03);
+    border: 1px solid #10103E;
+    color: #F1F6F8;
+    background-color: #10103E;
+}
+
+.Common-padding {
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+@media (min-width: 640px) {
+    .Common-padding {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+@media (min-width: 768px) {
+    .Common-padding {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .Common-padding {
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+}
+
+@media (min-width: 1280px) {
+    .Common-padding {
+        padding-left: 80px;
+        padding-right: 80px;
+    }
+}
+
+@media (min-width: 1536px) {
+    .Common-padding {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+}
+
+
+
+.Label-text {
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 16.4px;
+    color: #192433;
+    padding-bottom: 3px;
+
+    @media (min-width: 768px) {
+        font-size: 15px;
+        line-height: 18.4px;
+        padding-bottom: 4px;
+    }
+}
+
+.Mandatory-icon {
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 16.4px;
+    color: #BF1000;
+
+    @media (min-width: 768px) {
+        font-size: 15px;
+        line-height: 18.4px;
+    }
+}
+
+.Input-field {
+    width: 100%;
+    font-weight: 300;
+    font-size: 13px;
+    line-height: 16.4px;
+    color: #606D80;
+    padding: 12px;
+    background-color: #F5F8FA;
+    border-radius: 8px;
+    outline: none;
+
+    @media (min-width: 768px) {
+        font-size: 15px;
+        line-height: 18.4px;
+    }
+}
+
+.Input-field::placeholder {
+    color: #ADBAC0;
+}
+
+.Error-text {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15.4px;
+    color: #BF1000;
+
+    @media (min-width: 768px) {
+        font-size: 13px;
+        line-height: 16.4px;
+    }
+}
